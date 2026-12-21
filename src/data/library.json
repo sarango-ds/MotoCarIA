@@ -1,0 +1,114 @@
+[
+  {
+    "id": "lib-01",
+    "title": "Cambio de aceite y filtro",
+    "category": "Motor",
+    "vehicleType": "ambos",
+    "interval": "Auto: 5.000 km | Moto: 2.000 - 3.000 km",
+    "summary": "Usa el grado de viscosidad indicado en el manual. En trafico pesado de Quito conviene no extender el cambio porque el motor trabaja muchas horas a bajas velocidades.",
+    "steps": [
+      "Mide el nivel en superficie plana con el motor frio.",
+      "Verifica color y olor del aceite (si huele a quemado o esta muy negro, adelanta el cambio).",
+      "Cambia el filtro de aceite junto con el aceite y registra la fecha y el kilometraje."
+    ],
+    "keywords": ["aceite", "filtro", "lubricacion", "motor", "kilometraje"]
+  },
+  {
+    "id": "lib-02",
+    "title": "Revision de frenos (pastillas y liquido)",
+    "category": "Seguridad",
+    "vehicleType": "ambos",
+    "interval": "Cada 5.000 km o cada 6 meses",
+    "summary": "Las bajadas pronunciadas de Quito exigen mucho a los frenos. Un chirrido metalico o pedal esponjoso indica que debes acudir al taller sin esperar.",
+    "steps": [
+      "Revisa el nivel de liquido de frenos en el deposito transparente.",
+      "Observa el espesor de las pastillas si es visible por la mordaza.",
+      "No mezcles DOT 3 con DOT 4 sin verificar el manual del fabricante."
+    ],
+    "keywords": ["frenos", "pastillas", "liquido", "chirrido", "seguridad", "dot4"]
+  },
+  {
+    "id": "lib-03",
+    "title": "Tensado y lubricacion de cadena",
+    "category": "Transmision",
+    "vehicleType": "moto",
+    "interval": "Cada 500 km o despues de lluvia fuerte",
+    "summary": "Una cadena seca o floja desgasta rapido el kit de arrastre y puede salirse en marcha. Es el mantenimiento preventivo mas barato en una moto.",
+    "steps": [
+      "Limpia con cepillo suave y desengrasante seguro para retenes (O-ring).",
+      "Aplica lubricante especifico para cadena, no aceite quemado.",
+      "Comprueba la holgura recomendada en la calcomania del basculante (usualmente 2 a 3 cm)."
+    ],
+    "keywords": ["cadena", "moto", "arrastre", "sprocket", "grasa", "lluvia"]
+  },
+  {
+    "id": "lib-04",
+    "title": "Presion y estado de neumaticos",
+    "category": "Llantas",
+    "vehicleType": "ambos",
+    "interval": "Cada 15 dias (en frio)",
+    "summary": "La presion incorrecta aumenta el consumo de combustible, alarga la distancia de frenado y dana la llanta con los baches urbanos.",
+    "steps": [
+      "Revisa la presion antes de rodar trayectos largos (calcomania en puerta o manual).",
+      "Verifica que la labranza tenga al menos 1,6 mm (auto) o 1 mm (moto) de profundidad.",
+      "Busca grietas laterales, bultos o desgaste irregular."
+    ],
+    "keywords": ["llantas", "presion", "aire", "neumaticos", "desgaste", "baches"]
+  },
+  {
+    "id": "lib-05",
+    "title": "Sistema de enfriamiento y refrigerante",
+    "category": "Motor",
+    "vehicleType": "ambos",
+    "interval": "Revision visual cada mes / cambio cada 40.000 km",
+    "summary": "A 2.850 metros de altura en Quito el agua pura hierve antes. Usa refrigerante adecuado para evitar corrosion y sobrecalentamientos en congestiones.",
+    "steps": [
+      "Revisa el deposito auxiliar SOLO con el motor completamente frio.",
+      "No uses agua de llave; usa refrigerante premezclado o recomendado por marca.",
+      "Si el nivel baja con frecuencia, busca manchas bajo el carro o mangueras humedas."
+    ],
+    "keywords": ["refrigerante", "radiador", "temperatura", "calienta", "sobrecalentamiento", "altura"]
+  },
+  {
+    "id": "lib-06",
+    "title": "Cuidado de bateria y sistema electrico",
+    "category": "Electrico",
+    "vehicleType": "ambos",
+    "interval": "Cada 6 meses",
+    "summary": "Las mananas frias de la Sierra reducen temporalmente la capacidad de arranque de una bateria envejecida.",
+    "steps": [
+      "Revisa que los bornes esten firmes y sin sulfato (polvo blanco/verdoso).",
+      "Verifica si las luces del tablero pierden intensidad al dar arranque.",
+      "Evita dejar luces o radio encendidas con el motor apagado."
+    ],
+    "keywords": ["bateria", "bornes", "arranque", "no enciende", "alternador", "voltaje"]
+  },
+  {
+    "id": "lib-07",
+    "title": "Filtro de aire y efecto de la altitud",
+    "category": "Admision",
+    "vehicleType": "ambos",
+    "interval": "Revision cada 5.000 km / cambio cada 10.000 - 15.000 km",
+    "summary": "En Quito hay menos oxigeno que al nivel del mar; un filtro de aire tapado empeora el consumo y produce perdida de fuerza o humo negro.",
+    "steps": [
+      "Inspecciona si el papel del filtro esta muy oscuro o lleno de polvo.",
+      "Si es desechable, reemplazalo en lugar de sopletearlo con fuerza.",
+      "Asegurate de cerrar bien la caja del filtro para evitar fugas de polvo."
+    ],
+    "keywords": ["filtro aire", "humo negro", "consumo", "potencia", "altura", "quito"]
+  },
+  {
+    "id": "lib-08",
+    "title": "Luces, direccionales y revision tecnica (RTV)",
+    "category": "Seguridad",
+    "vehicleType": "ambos",
+    "interval": "Revision rapida mensual",
+    "summary": "Una revision basica de luces y parabrisas reduce riesgos en la lluvia y te evita rechazos en la Revision Tecnica Vehicular.",
+    "steps": [
+      "Prueba luces bajas, altas, direccionales, freno y emergencia con ayuda de otra persona.",
+      "Revisa el estado de las plumas limpiaparabrisas antes de epoca de lluvias.",
+      "Lleva siempre triangulos, botiquin, extintor vigente y llave de ruedas."
+    ],
+    "keywords": ["rtv", "revision tecnica", "luces", "plumas", "extintor", "matriculacion"]
+  }
+]

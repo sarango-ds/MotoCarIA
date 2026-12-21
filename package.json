@@ -1,0 +1,12 @@
+{
+  "name": "motocaria-mvp",
+  "version": "0.1.0",
+  "description": "MVP academico de MotoCarIA: gestion de mantenimiento vehicular, biblioteca offline y orientacion mecanica preventiva con advertencias de seguridad (Yavirac 2026-2).",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "author": "Anibal Sarango, Agustin Uchuari, Owen Lema (2-C)",
+  "license": "MIT"
+}

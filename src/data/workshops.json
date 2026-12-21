@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ws-01",
+    "name": "ECU 911 (Emergencias y accidentes)",
+    "zone": "Nacional / Quito",
+    "type": "Emergencia",
+    "phone": "911",
+    "hours": "24 horas",
+    "note": "Linea oficial gratuita para emergencias viales, incendios o personas heridas."
+  },
+  {
+    "id": "ws-02",
+    "name": "AMT Quito - Informacion y asistencia vial",
+    "zone": "Quito (DMQ)",
+    "type": "Institucional",
+    "phone": "1800-268-268",
+    "hours": "Horario institucional",
+    "note": "Consultas de RTV, matriculacion y reportes de novedades en la via (verificar vigencia en amt.gob.ec)."
+  },
+  {
+    "id": "ws-03",
+    "name": "Taller Ejemplo Norte (Referencial MVP)",
+    "zone": "Norte · Av. El Inca",
+    "type": "Autos y SUV",
+    "phone": "099-000-0101",
+    "hours": "Lun-Sab 08:30-18:00",
+    "note": "Registro demostrativo para el prototipo. En produccion solo se publican talleres verificados."
+  },
+  {
+    "id": "ws-04",
+    "name": "MotoTaller Centro (Referencial MVP)",
+    "zone": "Centro-Sur · Chimbacalle",
+    "type": "Motocicletas",
+    "phone": "099-000-0202",
+    "hours": "Lun-Sab 09:00-18:30",
+    "note": "Registro demostrativo: cambio de aceite, kit de arrastre, frenos y afinamiento basico."
+  },
+  {
+    "id": "ws-05",
+    "name": "Lubricadora del Valle (Referencial MVP)",
+    "zone": "Valle de Los Chillos · San Rafael",
+    "type": "Autos y motos",
+    "phone": "099-000-0303",
+    "hours": "Lun-Dom 08:00-17:30",
+    "note": "Registro demostrativo para visualizar filtros por zona en el directorio."
+  }
+]
+
