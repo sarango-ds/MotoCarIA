@@ -1,0 +1,10 @@
+{
+  "name": "MotoCarIA - Mantenimiento Vehicular",
+  "short_name": "MotoCarIA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0b5c8e",
+  "description": "Gestion de mantenimiento vehicular, biblioteca mecanica offline y orientacion preventiva con IA."
+}
+
